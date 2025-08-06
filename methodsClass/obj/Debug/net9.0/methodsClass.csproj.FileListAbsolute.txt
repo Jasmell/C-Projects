@@ -1,0 +1,15 @@
+C:\Programming\C# Apps\methodsClass\bin\Debug\net9.0\methodsClass.exe
+C:\Programming\C# Apps\methodsClass\bin\Debug\net9.0\methodsClass.deps.json
+C:\Programming\C# Apps\methodsClass\bin\Debug\net9.0\methodsClass.runtimeconfig.json
+C:\Programming\C# Apps\methodsClass\bin\Debug\net9.0\methodsClass.dll
+C:\Programming\C# Apps\methodsClass\bin\Debug\net9.0\methodsClass.pdb
+C:\Programming\C# Apps\methodsClass\obj\Debug\net9.0\methodsClass.GeneratedMSBuildEditorConfig.editorconfig
+C:\Programming\C# Apps\methodsClass\obj\Debug\net9.0\methodsClass.AssemblyInfoInputs.cache
+C:\Programming\C# Apps\methodsClass\obj\Debug\net9.0\methodsClass.AssemblyInfo.cs
+C:\Programming\C# Apps\methodsClass\obj\Debug\net9.0\methodsClass.csproj.CoreCompileInputs.cache
+C:\Programming\C# Apps\methodsClass\obj\Debug\net9.0\methodsClass.sourcelink.json
+C:\Programming\C# Apps\methodsClass\obj\Debug\net9.0\methodsClass.dll
+C:\Programming\C# Apps\methodsClass\obj\Debug\net9.0\refint\methodsClass.dll
+C:\Programming\C# Apps\methodsClass\obj\Debug\net9.0\methodsClass.pdb
+C:\Programming\C# Apps\methodsClass\obj\Debug\net9.0\methodsClass.genruntimeconfig.cache
+C:\Programming\C# Apps\methodsClass\obj\Debug\net9.0\ref\methodsClass.dll
